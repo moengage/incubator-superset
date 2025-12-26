@@ -135,5 +135,5 @@ setup(
         "Programming Language :: Python :: 3.6",
         "Programming Language :: Python :: 3.7",
     ],
-    tests_require=["flask-testing==0.8.0"],
+    tests_require=['pytest', "flask-testing==0.8.0"],
 )
