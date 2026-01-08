@@ -1,0 +1,27 @@
+[run]
+
+omit =
+    */tests/*
+    */test_*.py
+    */__init__.py
+    */.venv/*
+    */venv/*
+    setup.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    if __name__ == '__main__':
+    @abc\.abstractmethod
+    @abstractmethod
+    raise NotImplementedError
+    pass
+
+[html]
+directory = .reports
+
+[xml]
+output = .reports/coverage.xml
+
+[annotate]
+output = cov_annotate
